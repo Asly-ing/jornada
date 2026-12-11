@@ -1,0 +1,12 @@
+{
+  "title": "Jornada",
+  "language": "es-CO",
+  "description": "Registra ingresos, gastos y jornadas de trabajo en pesos colombianos.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
